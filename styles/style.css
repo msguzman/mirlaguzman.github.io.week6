@@ -1,0 +1,39 @@
+body {
+    background-color: #1a1a1a;
+    color: #f2f2f2;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Profile picture */
+.profile-pic {
+    width: 160px;
+    height: 160px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid #e67e22;
+}
+
+/* Section titles */
+.section-title {
+    color: #e67e22;
+    border-bottom: 2px solid #e67e22;
+    display: inline-block;
+    padding-bottom: 5px;
+    margin-bottom: 20px;
+}
+
+/* Navbar hover */
+.nav-link:hover {
+    color: #e67e22 !important;
+}
+
+/* Limit list width and keep it centered */
+.list-group {
+    max-width: 400px;
+    margin: 0 auto; /* centers the list block */
+}
+
+/* Footer */
+footer {
+    border-top: 1px solid #333;
+}
